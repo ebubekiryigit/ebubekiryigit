@@ -15,7 +15,7 @@
 | ioredis | Correct Sentinel retry ordering after node connection failures | Merged | [#2246](https://github.com/redis/ioredis/pull/2246) |
 | ioredis | Add node-role selection for Cluster Pub/Sub subscribers | Merged | [#2176](https://github.com/redis/ioredis/pull/2176) |
 | ioredis | Apply the selected node’s connection timeout to Cluster subscribers | Merged | [#2220](https://github.com/redis/ioredis/pull/2220) |
-| ioredis | Add replica-first Sentinel routing with primary fallback | Open | [#2221](https://github.com/redis/ioredis/pull/2221) |
+| ioredis | Add replica-first Sentinel routing with primary fallback | Merged | [#2221](https://github.com/redis/ioredis/pull/2221) |
 | xsock | Correct EOF logging during normal disconnects | Merged | [#1](https://github.com/bahadrix/xsock/pull/1) |
 
 ## Release testing and independent reviews
